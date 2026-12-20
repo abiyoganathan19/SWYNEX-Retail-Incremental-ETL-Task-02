@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Initial load,100 records inserted,100 inserted; 100 total,PASS,working_output.csv; etl-run-log.csv
+T02,Incremental new-record load,60 new records; total 160,60 inserted; 160 total,PASS,working_output.csv; etl-run-log.csv
+T03,Replay same batch,0 inserted; 0 updated; no duplicates,0 inserted; 0 updated; 60 skipped; duplicates=0,PASS,working_output.csv; etl-run-log.csv
+T04,Update existing event,0 inserted; 1 updated; total remains 160,0 inserted; 1 updated; total=160,PASS,test_inputs/test_only_updated_record.csv; working_output.csv
+T05,Empty input,Reject empty input,Empty-input test: Input is empty,PASS,incremental_etl.py

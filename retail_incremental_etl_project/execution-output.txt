@@ -1,0 +1,12 @@
+\n=== RETAIL INCREMENTAL ETL SUMMARY ===
+Original source records : 160
+Final output records    : 160
+Unique event IDs        : 160
+Duplicate event IDs     : 0
+Invalid timestamps      : 0
+Validation tests passed : 5/5
+Output file             : working_output.csv
+Run log                 : etl-run-log.csv
+Validation file         : validation-results.csv
+\nNote: test_inputs/test_only_updated_record.csv is a test-only modified copy.
+The original practice-data.csv remains unchanged.

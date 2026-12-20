@@ -1,0 +1,5 @@
+batch,input_records,inserted_records,updated_records,skipped_records,output_total_records,result
+Initial load,100,100,0,0,100,PASS
+Incremental load,60,60,0,0,160,PASS
+Replay same batch,60,0,0,60,160,PASS
+Test-only updated record,1,0,1,0,160,PASS
